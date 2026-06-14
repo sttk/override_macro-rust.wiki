@@ -1,4 +1,4 @@
-### *— Application to Data Access and Data Models in the sabi Framework —*
+***— Application to Data Access and Data Models in the sabi Framework —***
 
 **Authors:**
 * **Takayuki Sato** (GitHub: [@sttk](https://github.com/sttk))
