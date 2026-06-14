@@ -169,8 +169,6 @@ In this paper, we characterized `override_macro` as a powerful tool to overcome 
 
 In addition to the clean decoupling of the data access layer (method mapping) adopted by `sabi` [1], the extension of the Capability model as "Data Views" in the data model layer proposed herein simultaneously achieves type safety, high composability, and zero-cost abstraction. We believe this approach serves as a highly effective design pattern for developing safe, large-scale enterprise applications in Rust.
 
----
-
 ## References
 
 1. **sttk / sabi GitHub Repository.** Official source code and documentation for the `sabi` micro-framework. URL: [https://github.com/sabi-rust/sabi](https://www.google.com/search?q=https://github.com/sttk/sabi-rust)
