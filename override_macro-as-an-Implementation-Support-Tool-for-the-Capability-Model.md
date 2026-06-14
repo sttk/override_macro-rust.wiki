@@ -171,9 +171,9 @@ In addition to the clean decoupling of the data access layer (method mapping) ad
 
 ## References
 
-1. **sttk / sabi GitHub Repository.** Official source code and documentation for the `sabi` micro-framework. URL: [https://github.com/sabi-rust/sabi](https://www.google.com/search?q=https://github.com/sttk/sabi-rust)
+1. **sttk / sabi GitHub Repository.** Official source code and documentation for the `sabi` micro-framework. URL: [https://github.com/sttk/sabi-rust](https://github.com/sttk/sabi-rust)
 
-2. **sttk / override_macro GitHub Repository.** Official source code, implementation details, and test suites for the `override_macro` procedural macro crate. URL: [https://github.com/sabi-rust/override_macro](https://www.google.com/search?q=https://github.com/sttk/override_macro-rust)
+2. **sttk / override_macro GitHub Repository.** Official source code, implementation details, and test suites for the `override_macro` procedural macro crate. URL: [https://github.com/sttk/override_macro-rust](https://github.com/sttk/override_macro-rust)
 
 3. **Saltzer, J. H., & Schroeder, M. D. (1975). The protection of information in computer systems. *Proceedings of the IEEE*, 63(9), 1278-1308.** (Foundational paper defining the Principle of Least Privilege, which serves as the security basis for the Capability model.)
 
