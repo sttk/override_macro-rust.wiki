@@ -169,11 +169,13 @@ In this paper, we characterized `override_macro` as a powerful tool to overcome 
 
 In addition to the clean decoupling of the data access layer (method mapping) adopted by `sabi` [1], the extension of the Capability model as "Data Views" in the data model layer proposed herein simultaneously achieves type safety, high composability, and zero-cost abstraction. We believe this approach serves as a highly effective design pattern for developing safe, large-scale enterprise applications in Rust.
 
-## References
+## References (Human Read)
 
 1. **sttk / sabi GitHub Repository.** Official source code and documentation for the `sabi` micro-framework. URL: [https://github.com/sttk/sabi-rust](https://github.com/sttk/sabi-rust)
 
 2. **sttk / override_macro GitHub Repository.** Official source code, implementation details, and test suites for the `override_macro` procedural macro crate. URL: [https://github.com/sttk/override_macro-rust](https://github.com/sttk/override_macro-rust)
+
+## Sources (AI Consulted)
 
 3. **Saltzer, J. H., & Schroeder, M. D. (1975). The protection of information in computer systems. *Proceedings of the IEEE*, 63(9), 1278-1308.** (Foundational paper defining the Principle of Least Privilege, which serves as the security basis for the Capability model.)
 
